@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" role="img" aria-labelledby="name">
+  <title id="name">StableForge</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#081322"/>
+      <stop offset=".55" stop-color="#0e2037"/>
+      <stop offset="1" stop-color="#13355a"/>
+    </linearGradient>
+    <pattern id="grid" width="52" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 0 52 30M0 30 52 0M26 0V30" fill="none" stroke="#77baff" stroke-opacity=".1"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".32" stop-color="white" stop-opacity="0"/>
+      <stop offset=".8" stop-color="white"/>
+    </linearGradient>
+    <mask id="right">
+      <rect width="1200" height="232" fill="url(#fade)"/>
+    </mask>
+    <linearGradient id="steel" x2=".8" y2="1">
+      <stop stop-color="#8ec6ff"/>
+      <stop offset="1" stop-color="#3166a6"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="232" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="232" fill="url(#sky)"/>
+    <rect width="1200" height="232" fill="url(#grid)" mask="url(#right)"/>
+    <g fill="none" stroke="#79b8ff">
+      <path opacity=".3" d="m546 247 260-150h78m78-60h130l104-60M650 247l104-60h104m130 0h104l130-75"/>
+      <path opacity=".55" d="m650-23 156 90h52m208 60h52l104-60M676 262l78-45h156"/>
+      <circle cx="962" cy="112" r="141" opacity=".23"/>
+      <circle cx="962" cy="112" r="124" stroke-dasharray="2 8" opacity=".35"/>
+    </g>
+    <g fill="#89c4ff">
+      <circle cx="806" cy="67" r="4"/>
+      <circle cx="754" cy="187" r="3"/>
+      <circle cx="1092" cy="37" r="3"/>
+      <circle cx="1118" cy="127" r="4"/>
+    </g>
+    <text x="66" y="148" fill="#ffffff" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="98" font-weight="700" letter-spacing="-4">Stable<tspan fill="#91c5ff">Forge</tspan></text>
+    <g transform="translate(857 31)">
+      <path fill="url(#steel)" d="m208 49v16l-38 39v29l17 26h-19l-25-57 18-24z"/>
+      <path fill="#f8fbff" d="M0 57h64l6-8h138l-47 29H91l52 24 25 57h-27a20 20 0 0 0-40 0H63l21-38h39l-57-21-9-9Q14 79 0 57Z"/>
+      <path fill="#ff8119" d="M171 0Q174 20 194 23Q174 26 171 46Q168 26 148 23Q168 20 171 0Z"/>
+    </g>
+  </g>
+</svg>
